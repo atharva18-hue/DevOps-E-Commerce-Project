@@ -1,0 +1,9 @@
+---
+- name: Configure DevOps E-Commerce Environment
+  hosts: all
+  become: yes
+  vars:
+    app_user: devops
+  roles:
+    - common
+    - monitoring

@@ -1,0 +1,15 @@
+{{- range $service, $config := .Values.image }}
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ $service }}-service
+spec:
+  selector:
+    app: {{ $service }}
+  ports:
+    - protocol: TCP
+      port: {{ index $.Values.service.port $service }}
+      targetPort: {{ index $.Values.service.port $service }}
+  type: {{ $.Values.service.type }}
+---
+{{- end }}

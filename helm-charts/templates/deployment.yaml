@@ -1,0 +1,23 @@
+{{- range $service, $config := .Values.image }}
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ $service }}-deployment
+spec:
+  replicas: {{ $.Values.replicaCount }}
+  selector:
+    matchLabels:
+      app: {{ $service }}
+  template:
+    metadata:
+      labels:
+        app: {{ $service }}
+    spec:
+      containers:
+      - name: {{ $service }}
+        image: {{ $config.repository }}:{{ $config.tag }}
+        imagePullPolicy: {{ $config.pullPolicy }}
+        ports:
+        - containerPort: {{ index $.Values.service.port $service }}
+---
+{{- end }}
