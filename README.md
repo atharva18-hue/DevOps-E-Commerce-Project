@@ -1,5 +1,6 @@
-🚀 Scalable E-Commerce Microservices Platform with Automated CI/CD
-🎯 Project Overview
+## 🚀 Scalable E-Commerce Microservices Platform with Automated CI/CD
+
+## 🎯 Project Overview
 
 This project is a cloud-native, production-ready, scalable e-commerce platform built using Microservices Architecture and modern DevOps automation practices.
 It demonstrates how large-scale enterprises design, deploy, and manage applications that need to be highly available, secure, and scalable.
@@ -215,3 +216,4 @@ Name: Atharva Chavhan
 
 This project is licensed under the MIT License – see the LICENSE
  file for details.
+
