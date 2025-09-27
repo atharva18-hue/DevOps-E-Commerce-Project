@@ -157,20 +157,21 @@ Monitoring & Logging Layer – Prometheus + Grafana + ELK
 
 -----------------------------------------------------------------------------------------------
 
-## ⚙️ Technology Stack
+## ⚙️ **Technology Stack**  
 
-Layer	Tools / Technologies
-Frontend	React, Angular
-Backend	Python Flask, Node.js
-Containerization	Docker
-Orchestration	Kubernetes (EKS), Helm
-CI/CD	Jenkins, GitHub Actions
-Infrastructure	Terraform, Ansible
-Cloud	AWS (EKS, RDS, EC2, S3, ALB, IAM)
-Monitoring	Prometheus, Grafana
-Logging	ELK/EFK Stack
-Database	MySQL / PostgreSQL
-Scripting	Python, Bash
+| Layer              | Tools / Technologies |
+|-------------------|--------------------|
+| **Frontend**       | ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) |
+| **Backend**        | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) |
+| **Database**       | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) |
+| **Containerization** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) |
+| **Orchestration**  | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1C2E?style=flat&logo=helm&logoColor=white) |
+| **CI/CD**          | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github&logoColor=white) |
+| **Infrastructure / IaC** | ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white) |
+| **Cloud**          | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white) |
+| **Monitoring**     | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white) |
+| **Logging**        | ![ELK](https://img.shields.io/badge/ELK-005571?style=flat) |
+| **Scripting**      | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white) |
 
 -----------------------------------------------------------------------------
 
@@ -288,5 +289,6 @@ This project is licensed under the MIT License – see the LICENSE
  file for details.
 
 ----------------------------------------------------------------------------
+
 
 
