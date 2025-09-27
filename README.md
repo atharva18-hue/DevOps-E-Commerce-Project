@@ -101,39 +101,40 @@ Traditional monolithic applications are hard to scale and maintain. With Microse
 
 -------------------------------------------------
 
-## 🏗️ Project Architecture
-🔹 Layers
 
-Frontend Layer – React/Angular
-✔️ Modern, user-friendly UI for browsing, ordering, and payments
-✔️ Communicates with backend via REST APIs
+## 🏗️ **Project Architecture**
 
-Backend/Microservices Layer – Python Flask / Node.js
-✔️ Product, Order, Cart, and Payment Services
-✔️ Each service has its own REST API & independent scaling
+**Layers:**  
 
-Database Layer – AWS RDS (MySQL/Postgres)
-✔️ Persistent storage for products, orders, carts, and payments
+**Frontend Layer – React/Angular**  
+- Modern UI for browsing, ordering, payments  
+- Communicates via REST APIs  
 
-Containerization Layer – Docker
-✔️ Packages each microservice into isolated containers
+**Backend Layer – Python Flask / Node.js**  
+- Product, Order, Cart, Payment services  
+- Independent REST APIs & scaling  
 
-Orchestration Layer – Kubernetes (EKS) + Helm
-✔️ Load balancing, auto-healing, scaling, and service discovery
-✔️ Helm charts for reusable deployments
+**Database Layer – AWS RDS (MySQL/Postgres)**  
+- Persistent storage for products, orders, carts, payments  
 
-CI/CD Layer – Jenkins + GitHub Actions
-✔️ Code push → test → build → DockerHub → deploy → monitor
+**Containerization – Docker**  
+- Packages each microservice into isolated containers  
 
-Infrastructure Layer – Terraform + Ansible
-✔️ Terraform → VPC, Subnets, RDS, EKS, S3, ALB, Security Groups
-✔️ Ansible → Server configurations, dependencies, deployments
+**Orchestration – Kubernetes (EKS) + Helm**  
+- Auto-scaling, load balancing, auto-healing, service discovery  
 
-Monitoring & Logging Layer – Prometheus + Grafana + ELK
-✔️ Prometheus → collects service metrics
-✔️ Grafana → dashboards with real-time monitoring
-✔️ ELK (Elastic, Fluentd, Kibana) → centralized logging & visualization
-✔️ AlertManager → Slack/Email notifications for failures
+**CI/CD – Jenkins + GitHub Actions**  
+- Code push → test → build → DockerHub → deploy  
+
+**Infrastructure – Terraform + Ansible**  
+- Terraform → VPC, Subnets, RDS, EKS, S3, ALB, Security Groups  
+- Ansible → Server configs, dependencies, deployments  
+
+**Monitoring & Logging – Prometheus + Grafana + ELK**  
+- Prometheus → metrics  
+- Grafana → dashboards  
+- ELK → centralized logs  
+- AlertManager → Slack/Email notifications
 
 --------------------------------------------------------------------------------
 
@@ -289,6 +290,7 @@ This project is licensed under the MIT License – see the LICENSE
  file for details.
 
 ----------------------------------------------------------------------------
+
 
 
 
