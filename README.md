@@ -17,7 +17,9 @@ In short, this project is not just an e-commerce app — it is a complete DevOps
 ✔️ Security Best Practices
 ✔️ Scalable System Design
 
-✅ Key Goals
+--------------------------------------------------------------------------------------
+
+## ✅ Key Goals
 
 🧩 Build a modular & scalable e-commerce system.
 
@@ -29,7 +31,9 @@ In short, this project is not just an e-commerce app — it is a complete DevOps
 
 📊 Implement Monitoring, Logging, and Alerting for production readiness.
 
-🛠️ Why Microservices?
+------------------------------------------------------------------------------------
+
+## 🛠️ Why Microservices?
 
 Traditional monolithic applications are hard to scale and maintain. With Microservices Architecture, the platform is divided into small, independent components:
 
@@ -41,7 +45,9 @@ Traditional monolithic applications are hard to scale and maintain. With Microse
 
 🌐 Frontend (React/Angular) – customer-facing interface.
 
-✨ Advantages of Microservices:
+----------------------------------------------------------------
+
+## ✨ Advantages of Microservices:
 
 🚀 Independent Development & Deployment
 
@@ -51,7 +57,9 @@ Traditional monolithic applications are hard to scale and maintain. With Microse
 
 🧰 Polyglot Development – choose the best language/tech for each service
 
-🏗️ Project Architecture
+-------------------------------------------------
+
+## 🏗️ Project Architecture
 🔹 Layers
 
 Frontend Layer – React/Angular
@@ -85,7 +93,9 @@ Monitoring & Logging Layer – Prometheus + Grafana + ELK
 ✔️ ELK (Elastic, Fluentd, Kibana) → centralized logging & visualization
 ✔️ AlertManager → Slack/Email notifications for failures
 
-🔄 End-to-End Workflow
+--------------------------------------------------------------------------------
+
+## 🔄 End-to-End Workflow
 
 👩‍💻 User Interaction – Customer browses products & places orders on frontend.
 
@@ -103,7 +113,10 @@ Monitoring & Logging Layer – Prometheus + Grafana + ELK
 
 🔐 Security – AWS Secrets Manager & K8s Secrets manage credentials.
 
-⚙️ Technology Stack
+-----------------------------------------------------------------------------------------------
+
+## ⚙️ Technology Stack
+
 Layer	Tools / Technologies
 Frontend	React, Angular
 Backend	Python Flask, Node.js
@@ -116,7 +129,11 @@ Monitoring	Prometheus, Grafana
 Logging	ELK/EFK Stack
 Database	MySQL / PostgreSQL
 Scripting	Python, Bash
-📦 Infrastructure as Code (IaC)
+
+-----------------------------------------------------------------------------
+
+## 📦 Infrastructure as Code (IaC)
+
 Terraform
 
 Provisions AWS resources automatically
@@ -133,7 +150,9 @@ Installs dependencies
 
 Deploys apps into Kubernetes
 
-🚀 CI/CD Pipeline
+----------------------------------------------------------------------
+
+## 🚀 CI/CD Pipeline
 
 Stages:
 
@@ -149,7 +168,9 @@ Deploy Stage → Helm deploys services into Kubernetes cluster
 
 Monitor Stage → Prometheus + Grafana track application health
 
-✨ Benefits:
+---------------------------------------------------------------------------------
+
+## ✨ Benefits:
 
 🚫 No manual deployments
 
@@ -167,8 +188,9 @@ ELK/EFK Stack → Centralized log management with Kibana
 
 AlertManager → Alerts DevOps team via Slack/Email
 
-🔑 Why?
-Ensures high availability, quick issue detection, and proactive fixes before customers are impacted.
+
+## 🔑 Why?
+## Ensures high availability, quick issue detection, and proactive fixes before customers are impacted.
 
 🔐 Security Best Practices
 
@@ -190,7 +212,9 @@ Ensures high availability, quick issue detection, and proactive fixes before cus
 
 🔄 EKS Auto-Healing → Automatically replaces failed nodes
 
-🤝 Contribution
+----------------------------------------------------------
+
+## 🤝 Contribution
 
 Fork this repo
 
@@ -202,7 +226,9 @@ Push to branch → git push origin feature-name
 
 Open a Pull Request 🚀
 
-👨‍💻 Author
+---------------------------------------------------------
+
+## 👨‍💻 Author
 
 Name: Atharva Chavhan
 
@@ -212,8 +238,11 @@ Name: Atharva Chavhan
 
 🔗 LinkedIn: Atharva Chavhan
 
-📜 License
+---------------------------------------------------
+
+## 📜 License
 
 This project is licensed under the MIT License – see the LICENSE
  file for details.
 
+----------------------------------------------------------------------------
