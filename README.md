@@ -60,18 +60,13 @@ In short, this project is not just an e-commerce app — it is a complete DevOps
 ✔️ Scalable System Design
 
 --------------------------------------------------------------------------------------
+## ✅ **Key Goals**
 
-## ✅ Key Goals
-
-🧩 Build a modular & scalable e-commerce system.
-
-⚡ Automate delivery with CI/CD pipelines.
-
-📦 Use Docker for containerization & Kubernetes (EKS) for orchestration.
-
-🛠️ Manage infra with Terraform + Ansible (IaC).
-
-📊 Implement Monitoring, Logging, and Alerting for production readiness.
+- 🧩 Build a **modular & scalable e-commerce system**  
+- ⚡ Automate delivery with **CI/CD pipelines**  
+- 📦 Use **Docker** for containerization & **Kubernetes (EKS)** for orchestration  
+- 🛠️ Manage infra with **Terraform + Ansible (IaC)**  
+- 📊 Implement **Monitoring, Logging, and Alerting** for production readiness  
 
 ------------------------------------------------------------------------------------
 
@@ -175,18 +170,17 @@ Traditional monolithic applications are hard to scale and maintain. With Microse
 | **Scripting**      | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white) |
 
 -----------------------------------------------------------------------------
-
 ## 📦 Infrastructure as Code (IaC)
 
-Terraform
+**Terraform**
 
 Provisions AWS resources automatically
 
-Creates VPC, Subnets, RDS, EKS Cluster, S3, ALB, Security Groups
+VPC, Subnets, RDS, EKS Cluster, S3, ALB, Security Groups
 
-Ensures reproducible infra
+Reproducible infrastructure
 
-Ansible
+**Ansible**
 
 Configures EC2 worker nodes
 
@@ -290,6 +284,7 @@ This project is licensed under the MIT License – see the LICENSE
  file for details.
 
 ----------------------------------------------------------------------------
+
 
 
 
