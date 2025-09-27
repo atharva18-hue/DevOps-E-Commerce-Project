@@ -1,4 +1,4 @@
-# <p align="center">🚀 <span style="color:#4CAF50">Scalable E-Commerce Microservices Platform with Automated CI/CD</span></p>
+# <p align="center">🚀 <span style="color:#4CAF50">Scalable ECommerce Microservices Platform with Automated CI/CD</span></p>
 
 <p align="center">
   <!-- Frontend -->
