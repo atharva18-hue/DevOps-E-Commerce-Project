@@ -1,11 +1,44 @@
 # <p align="center">🚀 <span style="color:#4CAF50">Scalable E-Commerce Microservices Platform with Automated CI/CD</span></p>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/Frontend-React%20%26%20Angular-blue?style=flat&logo=react&logoColor=white" alt="Frontend"/>
-  <img src="https://img.shields.io/badge/Backend-Python%20%26%20Node.js-orange?style=flat&logo=python&logoColor=white" alt="Backend"/>
-  <img src="https://img.shields.io/badge/Containerization-Docker-lightblue?style=flat&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Orchestration-Kubernetes%20%26%20Helm-blueviolet?style=flat&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
-  <img src="https://img.shields.io/badge/CI-CD-Jenkins%20%26%20GitHub%20Actions-red?style=flat&logo=jenkins&logoColor=white" alt="CI/CD"/>
-  <img src="https://img.shields.io/badge/Cloud-AWS-yellow?style=flat&logo=amazon-aws&logoColor=white" alt="AWS"/>
+  <!-- Frontend -->
+  <img src="https://img.shields.io/badge/Frontend-React-blue?style=flat&logo=react&logoColor=white" alt="React"/>
+  <img src="https://img.shields.io/badge/Frontend-Angular-DD0031?style=flat&logo=angular&logoColor=white" alt="Angular"/>
+  
+  <!-- Backend -->
+  <img src="https://img.shields.io/badge/Backend-Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Backend-Node.js-339933?style=flat&logo=node.js&logoColor=white" alt="Node.js"/>
+  
+  <!-- Database -->
+  <img src="https://img.shields.io/badge/Database-MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  
+  <!-- Containerization -->
+  <img src="https://img.shields.io/badge/Containerization-Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker"/>
+  
+  <!-- Orchestration -->
+  <img src="https://img.shields.io/badge/Orchestration-Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Orchestration-Helm-0F1C2E?style=flat&logo=helm&logoColor=white" alt="Helm"/>
+  
+  <!-- CI/CD -->
+  <img src="https://img.shields.io/badge/CI-CD-Jenkins-D24939?style=flat&logo=jenkins&logoColor=white" alt="Jenkins"/>
+  <img src="https://img.shields.io/badge/CI-CD-GitHub%20Actions-2088FF?style=flat&logo=github&logoColor=white" alt="GitHub Actions"/>
+  
+  <!-- Infrastructure & IaC -->
+  <img src="https://img.shields.io/badge/Infrastructure-Terraform-7B42BC?style=flat&logo=terraform&logoColor=white" alt="Terraform"/>
+  <img src="https://img.shields.io/badge/Infrastructure-Ansible-EE0000?style=flat&logo=ansible&logoColor=white" alt="Ansible"/>
+  
+  <!-- Cloud -->
+  <img src="https://img.shields.io/badge/Cloud-AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white" alt="AWS"/>
+  
+  <!-- Monitoring & Logging -->
+  <img src="https://img.shields.io/badge/Monitoring-Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white" alt="Prometheus"/>
+  <img src="https://img.shields.io/badge/Monitoring-Grafana-F46800?style=flat&logo=grafana&logoColor=white" alt="Grafana"/>
+  <img src="https://img.shields.io/badge/Logging-ELK-005571?style=flat" alt="ELK"/>
+  
+  <!-- Scripting -->
+  <img src="https://img.shields.io/badge/Scripting-Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Scripting-Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white" alt="Bash"/>
 </p>
 
 -------------------------------------------------------------------------------------------------------
@@ -255,4 +288,5 @@ This project is licensed under the MIT License – see the LICENSE
  file for details.
 
 ----------------------------------------------------------------------------
+
 
