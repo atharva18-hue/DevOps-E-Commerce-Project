@@ -1,5 +1,14 @@
-## 🚀 Scalable E-Commerce Microservices Platform with Automated CI/CD
+# <p align="center">🚀 <span style="color:#4CAF50">Scalable E-Commerce Microservices Platform with Automated CI/CD</span></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-React%20%26%20Angular-blue?style=flat&logo=react&logoColor=white" alt="Frontend"/>
+  <img src="https://img.shields.io/badge/Backend-Python%20%26%20Node.js-orange?style=flat&logo=python&logoColor=white" alt="Backend"/>
+  <img src="https://img.shields.io/badge/Containerization-Docker-lightblue?style=flat&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Orchestration-Kubernetes%20%26%20Helm-blueviolet?style=flat&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/CI-CD-Jenkins%20%26%20GitHub%20Actions-red?style=flat&logo=jenkins&logoColor=white" alt="CI/CD"/>
+  <img src="https://img.shields.io/badge/Cloud-AWS-yellow?style=flat&logo=amazon-aws&logoColor=white" alt="AWS"/>
+</p>
 
+-------------------------------------------------------------------------------------------------------
 ## 🎯 Project Overview
 
 This project is a cloud-native, production-ready, scalable e-commerce platform built using Microservices Architecture and modern DevOps automation practices.
@@ -246,3 +255,4 @@ This project is licensed under the MIT License – see the LICENSE
  file for details.
 
 ----------------------------------------------------------------------------
+
