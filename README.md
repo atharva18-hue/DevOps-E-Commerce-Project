@@ -272,9 +272,9 @@ Name: Atharva Chavhan
 
 📧 Email: atharvachavhan18@gmail.com
 
-💻 GitHub: atharva18-hue
+💻 GitHub: https://github.com/atharva18-hue
 
-🔗 LinkedIn: Atharva Chavhan
+🔗 LinkedIn: https://www.linkedin.com/in/atharva-chavhan-b5742b259/
 
 ---------------------------------------------------
 
@@ -284,6 +284,7 @@ This project is licensed under the MIT License – see the LICENSE
  file for details.
 
 ----------------------------------------------------------------------------
+
 
 
 
