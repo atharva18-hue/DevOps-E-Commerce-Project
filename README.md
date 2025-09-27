@@ -251,6 +251,136 @@ AlertManager → Alerts DevOps team via Slack/Email
 🔄 EKS Auto-Healing → Automatically replaces failed nodes
 
 ----------------------------------------------------------
+## 🏃 How to Run This Project
+
+This project can be run **locally using Docker Compose** or **on Kubernetes (Minikube / Cloud EKS)**. You can also deploy the full infrastructure with **Terraform + Ansible**. Follow the steps below:
+
+---
+
+## 1️⃣ Clone the Repository
+
+git clone https://github.com/atharva18-hue/DevOps-E-Commerce-Project.git
+cd DevOps-E-Commerce-Project
+
+--------------------------------------
+
+## 2️⃣ Run Locally with Docker Compose
+
+**All microservices (frontend + product + order) are containerized with Docker.**
+
+**Build Docker images:**
+docker-compose build
+
+**Start the services:**
+docker-compose up -d
+
+**Check running containers:**
+docker ps
+
+**Access Frontend:**
+Open browser: http://localhost:80
+
+**Stop all containers:**
+docker-compose down
+
+**✅ Tip: Use docker-compose logs -f to view service logs in real-time.**
+
+------------------------------------------------------------------------
+
+## 3️⃣ Run on Kubernetes (Minikube or Cloud Cluster)
+
+**Start Minikube (or use your cloud EKS/GKE cluster):**
+minikube start
+
+**Create a namespace:**
+kubectl create namespace devops-project
+
+**Deploy Microservices:**
+
+kubectl apply -f kubernetes/product-deployment.yaml -n devops-project
+kubectl apply -f kubernetes/product-service.yaml -n devops-project
+
+kubectl apply -f kubernetes/order-deployment.yaml -n devops-project
+kubectl apply -f kubernetes/order-service.yaml -n devops-project
+
+kubectl apply -f kubernetes/frontend-deployment.yaml -n devops-project
+kubectl apply -f kubernetes/frontend-service.yaml -n devops-project
+
+**Check pods and services:**
+kubectl get pods -n devops-project
+kubectl get svc -n devops-project
+
+**Port forward Frontend service to local machine:**
+kubectl port-forward svc/frontend-service 8080:80 -n devops-project
+Access frontend: http://localhost:8080
+
+**✅ Tip: Use kubectl logs <pod-name> -n devops-project to debug pods.**
+
+-------------------------------------------------------------------------
+
+## 4️⃣ Deploy with Helm (Optional)
+
+**You can deploy the project via Helm charts:**
+ **Install**
+helm install devops-ecommerce ./helm-charts -n devops-project
+
+ **Upgrade after changes**
+helm upgrade devops-ecommerce ./helm-charts -n devops-project
+
+ **Uninstall**
+helm uninstall devops-ecommerce -n devops-project
+
+**✅ Tip: Helm manages your deployments, services, and configs in one package.**
+
+-------------------------------------------------------------------------
+
+## 5️⃣ Infrastructure as Code (Terraform + Ansible)
+
+**Terraform:**
+cd terraform
+terraform init
+terraform plan
+terraform apply
+This creates VPC, subnets, EKS cluster, RDS, S3 buckets, and IAM roles.
+
+**Ansible:**
+cd ../ansible
+ansible-playbook -i inventory playbook.yml
+Installs dependencies on servers and deploys microservices.
+
+**✅ Tip: Terraform + Ansible together enable full automation of infrastructure + deployments.**
+
+----------------------------------------------------------------------
+
+## 6️⃣ Verify & Access
+
+**Frontend:** http://localhost:8080 (Docker/K8s port-forward)
+
+**APIs: Use Postman or browser to test:**
+GET /products
+POST /order
+
+**Monitoring Dashboards:**
+Prometheus → http://<prometheus-ip>:9090
+Grafana → http://<grafana-ip>:3000
+Logging: Kibana/EFK stack to visualize logs from all services.
+
+-------------------------------------------------------------
+
+## 7️⃣ Stop/Teardown
+
+**Docker Compose:**
+docker-compose down
+
+**Kubernetes:**
+kubectl delete namespace devops-project
+
+**Terraform (destroy infra):**
+terraform destroy
+
+**⚠️ Make sure to save important data before destroying resources.**
+
+---------------------------------------------------------------------------------------
 
 ## 🤝 Contribution
 
@@ -284,6 +414,7 @@ This project is licensed under the MIT License – see the LICENSE
  file for details.
 
 ----------------------------------------------------------------------------
+
 
 
 
