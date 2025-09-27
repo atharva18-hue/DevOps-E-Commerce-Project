@@ -260,6 +260,7 @@ This project can be run **locally using Docker Compose** or **on Kubernetes (Min
 ## 1️⃣ Clone the Repository
 
 git clone https://github.com/atharva18-hue/DevOps-E-Commerce-Project.git
+
 cd DevOps-E-Commerce-Project
 
 --------------------------------------
@@ -298,20 +299,25 @@ kubectl create namespace devops-project
 **Deploy Microservices:**
 
 kubectl apply -f kubernetes/product-deployment.yaml -n devops-project
+
 kubectl apply -f kubernetes/product-service.yaml -n devops-project
 
 kubectl apply -f kubernetes/order-deployment.yaml -n devops-project
+
 kubectl apply -f kubernetes/order-service.yaml -n devops-project
 
 kubectl apply -f kubernetes/frontend-deployment.yaml -n devops-project
+
 kubectl apply -f kubernetes/frontend-service.yaml -n devops-project
 
 **Check pods and services:**
 kubectl get pods -n devops-project
+
 kubectl get svc -n devops-project
 
 **Port forward Frontend service to local machine:**
 kubectl port-forward svc/frontend-service 8080:80 -n devops-project
+
 Access frontend: http://localhost:8080
 
 **✅ Tip: Use kubectl logs <pod-name> -n devops-project to debug pods.**
@@ -338,15 +344,22 @@ helm uninstall devops-ecommerce -n devops-project
 
 **Terraform:**
 cd terraform
+
 terraform init
+
 terraform plan
+
 terraform apply
+
 This creates VPC, subnets, EKS cluster, RDS, S3 buckets, and IAM roles.
 
 **Ansible:**
 cd ../ansible
+
 ansible-playbook -i inventory playbook.yml
+
 Installs dependencies on servers and deploys microservices.
+
 
 **✅ Tip: Terraform + Ansible together enable full automation of infrastructure + deployments.**
 
@@ -358,11 +371,14 @@ Installs dependencies on servers and deploys microservices.
 
 **APIs: Use Postman or browser to test:**
 GET /products
+
 POST /order
 
 **Monitoring Dashboards:**
 Prometheus → http://<prometheus-ip>:9090
+
 Grafana → http://<grafana-ip>:3000
+
 Logging: Kibana/EFK stack to visualize logs from all services.
 
 -------------------------------------------------------------
@@ -414,6 +430,7 @@ This project is licensed under the MIT License – see the LICENSE
  file for details.
 
 ----------------------------------------------------------------------------
+
 
 
 
