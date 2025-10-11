@@ -1,4 +1,4 @@
-# <p align="center">🚀 <span style="color:#4CAF50">Scalable E-Commerce Microservices Platform with Automated CI/CD</span></p>
+# <p align="center"> <span style="color:#4CAF50">Scalable E-Commerce Microservices Platform with Automated CI/CD</span></p>
 
 <p align="center">
   <!-- Frontend -->
@@ -42,7 +42,7 @@
 </p>
 
 -------------------------------------------------------------------------------------------------------
-## 🎯 Project Overview
+##  Project Overview
 
 This project is a cloud-native, production-ready, scalable e-commerce platform built using Microservices Architecture and modern DevOps automation practices.
 It demonstrates how large-scale enterprises design, deploy, and manage applications that need to be highly available, secure, and scalable.
@@ -52,52 +52,52 @@ Unlike a monolithic application, the platform is divided into independent micros
 The entire infrastructure is provisioned using Infrastructure as Code (Terraform + Ansible), ensuring consistency across environments. The system is monitored in real-time using Prometheus + Grafana and logs are centralized with the ELK stack (Elasticsearch, Fluentd, Kibana).
 
 In short, this project is not just an e-commerce app — it is a complete DevOps showcase, proving expertise in:
-✔️ Cloud Computing (AWS)
-✔️ CI/CD Automation
-✔️ Containerization & Orchestration
-✔️ Monitoring & Logging
-✔️ Security Best Practices
-✔️ Scalable System Design
+ Cloud Computing (AWS)
+ CI/CD Automation
+ Containerization & Orchestration
+ Monitoring & Logging
+ Security Best Practices
+ Scalable System Design
 
 --------------------------------------------------------------------------------------
-## ✅ **Key Goals**
+##  **Key Goals**
 
-- 🧩 Build a **modular & scalable e-commerce system**  
-- ⚡ Automate delivery with **CI/CD pipelines**  
-- 📦 Use **Docker** for containerization & **Kubernetes (EKS)** for orchestration  
-- 🛠️ Manage infra with **Terraform + Ansible (IaC)**  
-- 📊 Implement **Monitoring, Logging, and Alerting** for production readiness  
+-  Build a **modular & scalable e-commerce system**  
+-  Automate delivery with **CI/CD pipelines**  
+- Use **Docker** for containerization & **Kubernetes (EKS)** for orchestration  
+-  Manage infra with **Terraform + Ansible (IaC)**  
+-  Implement **Monitoring, Logging, and Alerting** for production readiness  
 
 ------------------------------------------------------------------------------------
 
-## 🛠️ Why Microservices?
+##  Why Microservices?
 
 Traditional monolithic applications are hard to scale and maintain. With Microservices Architecture, the platform is divided into small, independent components:
 
-🛒 Product Service – manages product catalog.
+ Product Service – manages product catalog.
 
-📦 Order Service – handles customer orders.
+ Order Service – handles customer orders.
 
-💳 Cart & Payment Service – manages checkout and payments.
+ Cart & Payment Service – manages checkout and payments.
 
-🌐 Frontend (React/Angular) – customer-facing interface.
+ Frontend (React/Angular) – customer-facing interface.
 
 ----------------------------------------------------------------
 
-## ✨ Advantages of Microservices:
+##  Advantages of Microservices:
 
-🚀 Independent Development & Deployment
+ Independent Development & Deployment
 
-📈 Scale only the heavy-load services
+ Scale only the heavy-load services
 
-🛡️ Fault Isolation – one failure won’t crash the whole system
+ Fault Isolation – one failure won’t crash the whole system
 
-🧰 Polyglot Development – choose the best language/tech for each service
+ Polyglot Development – choose the best language/tech for each service
 
 -------------------------------------------------
 
 
-## 🏗️ **Project Architecture**
+##  **Project Architecture**
 
 **Layers:**  
 
@@ -133,27 +133,27 @@ Traditional monolithic applications are hard to scale and maintain. With Microse
 
 --------------------------------------------------------------------------------
 
-## 🔄 End-to-End Workflow
+##  End-to-End Workflow
 
-👩‍💻 User Interaction – Customer browses products & places orders on frontend.
+ User Interaction – Customer browses products & places orders on frontend.
 
-🌐 API Calls – Frontend communicates with Product/Order/Cart/Payment services.
+ API Calls – Frontend communicates with Product/Order/Cart/Payment services.
 
-🛠️ Microservices Execution – Each service runs in its own Docker container (K8s pod).
+ Microservices Execution – Each service runs in its own Docker container (K8s pod).
 
-🗄️ Database Ops – Data stored securely in AWS RDS.
+ Database Ops – Data stored securely in AWS RDS.
 
-⚙️ CI/CD Automation – Code push → Jenkins pipeline builds/tests → Docker image pushed → Deployed to EKS with Helm.
+ CI/CD Automation – Code push → Jenkins pipeline builds/tests → Docker image pushed → Deployed to EKS with Helm.
 
-📊 Monitoring & Logging – Prometheus tracks metrics, Grafana dashboards visualize, ELK stores logs.
+ Monitoring & Logging – Prometheus tracks metrics, Grafana dashboards visualize, ELK stores logs.
 
-📈 Scaling & HA – Kubernetes autoscaling + replicas ensure high availability.
+ Scaling & HA – Kubernetes autoscaling + replicas ensure high availability.
 
-🔐 Security – AWS Secrets Manager & K8s Secrets manage credentials.
+ Security – AWS Secrets Manager & K8s Secrets manage credentials.
 
 -----------------------------------------------------------------------------------------------
 
-## ⚙️ **Technology Stack**  
+##  **Technology Stack**  
 
 | Layer              | Tools / Technologies |
 |-------------------|--------------------|
@@ -170,7 +170,7 @@ Traditional monolithic applications are hard to scale and maintain. With Microse
 | **Scripting**      | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white) |
 
 -----------------------------------------------------------------------------
-## 📦 Infrastructure as Code (IaC)
+##  Infrastructure as Code (IaC)
 
 **Terraform**
 
@@ -190,7 +190,7 @@ Deploys apps into Kubernetes
 
 ----------------------------------------------------------------------
 
-## 🚀 CI/CD Pipeline
+##  CI/CD Pipeline
 
 Stages:
 
@@ -208,15 +208,15 @@ Monitor Stage → Prometheus + Grafana track application health
 
 ---------------------------------------------------------------------------------
 
-## ✨ Benefits:
+##  Benefits:
 
-🚫 No manual deployments
+ No manual deployments
 
-⚡ Faster bug fixes & releases
+ Faster bug fixes & releases
 
-🔄 Continuous delivery & zero-downtime updates
+ Continuous delivery & zero-downtime updates
 
-📊 Monitoring & Logging
+ Monitoring & Logging
 
 Prometheus → Collects CPU, memory, latency, request metrics
 
@@ -227,37 +227,37 @@ ELK/EFK Stack → Centralized log management with Kibana
 AlertManager → Alerts DevOps team via Slack/Email
 
 
-## 🔑 Why?
+##  Why?
 ## Ensures high availability, quick issue detection, and proactive fixes before customers are impacted.
 
-🔐 Security Best Practices
+ Security Best Practices
 
-🔑 Secrets Management → K8s Secrets + AWS Secrets Manager
+ Secrets Management → K8s Secrets + AWS Secrets Manager
 
-🛡️ IAM Roles → Least privilege access controls
+ IAM Roles → Least privilege access controls
 
-🔒 SSL/HTTPS → Configured with AWS ALB
+ SSL/HTTPS → Configured with AWS ALB
 
-🌐 Network Policies → Restrict inter-service communication
+ Network Policies → Restrict inter-service communication
 
-📈 Scalability & Production Readiness
+ Scalability & Production Readiness
 
-⚖️ Horizontal Pod Autoscaler (HPA) → Auto-scales pods dynamically
+ Horizontal Pod Autoscaler (HPA) → Auto-scales pods dynamically
 
-🟢 High Availability → Multiple replicas ensure zero downtime
+ High Availability → Multiple replicas ensure zero downtime
 
-🚧 Fault Tolerance → Service isolation prevents cascading failures
+ Fault Tolerance → Service isolation prevents cascading failures
 
-🔄 EKS Auto-Healing → Automatically replaces failed nodes
+ EKS Auto-Healing → Automatically replaces failed nodes
 
 ----------------------------------------------------------
-## 🏃 How to Run This Project
+##  How to Run This Project
 
 This project can be run **locally using Docker Compose** or **on Kubernetes (Minikube / Cloud EKS)**. You can also deploy the full infrastructure with **Terraform + Ansible**. Follow the steps below:
 
 ---
 
-## 1️⃣ Clone the Repository
+## 1️ Clone the Repository
 
 git clone https://github.com/atharva18-hue/DevOps-E-Commerce-Project.git
 
@@ -265,7 +265,7 @@ cd DevOps-E-Commerce-Project
 
 --------------------------------------
 
-## 2️⃣ Run Locally with Docker Compose
+## 2️ Run Locally with Docker Compose
 
 **All microservices (frontend + product + order) are containerized with Docker.**
 
@@ -284,11 +284,11 @@ Open browser: http://localhost:80
 **Stop all containers:**
 docker-compose down
 
-**✅ Tip: Use docker-compose logs -f to view service logs in real-time.**
+** Tip: Use docker-compose logs -f to view service logs in real-time.**
 
 ------------------------------------------------------------------------
 
-## 3️⃣ Run on Kubernetes (Minikube or Cloud Cluster)
+## 3️ Run on Kubernetes (Minikube or Cloud Cluster)
 
 **Start Minikube (or use your cloud EKS/GKE cluster):**
 minikube start
@@ -320,11 +320,11 @@ kubectl port-forward svc/frontend-service 8080:80 -n devops-project
 
 Access frontend: http://localhost:8080
 
-**✅ Tip: Use kubectl logs <pod-name> -n devops-project to debug pods.**
+** Tip: Use kubectl logs <pod-name> -n devops-project to debug pods.**
 
 -------------------------------------------------------------------------
 
-## 4️⃣ Deploy with Helm (Optional)
+## 4️ Deploy with Helm (Optional)
 
 **You can deploy the project via Helm charts:**
  **Install**
@@ -336,11 +336,11 @@ helm upgrade devops-ecommerce ./helm-charts -n devops-project
  **Uninstall**
 helm uninstall devops-ecommerce -n devops-project
 
-**✅ Tip: Helm manages your deployments, services, and configs in one package.**
+** Tip: Helm manages your deployments, services, and configs in one package.**
 
 -------------------------------------------------------------------------
 
-## 5️⃣ Infrastructure as Code (Terraform + Ansible)
+## 5️ Infrastructure as Code (Terraform + Ansible)
 
 **Terraform:**
 cd terraform
@@ -361,11 +361,11 @@ ansible-playbook -i inventory playbook.yml
 Installs dependencies on servers and deploys microservices.
 
 
-**✅ Tip: Terraform + Ansible together enable full automation of infrastructure + deployments.**
+** Tip: Terraform + Ansible together enable full automation of infrastructure + deployments.**
 
 ----------------------------------------------------------------------
 
-## 6️⃣ Verify & Access
+## 6️ Verify & Access
 
 **Frontend:** http://localhost:8080 (Docker/K8s port-forward)
 
@@ -383,7 +383,7 @@ Logging: Kibana/EFK stack to visualize logs from all services.
 
 -------------------------------------------------------------
 
-## 7️⃣ Stop/Teardown
+## 7️ Stop/Teardown
 
 **Docker Compose:**
 docker-compose down
@@ -394,11 +394,11 @@ kubectl delete namespace devops-project
 **Terraform (destroy infra):**
 terraform destroy
 
-**⚠️ Make sure to save important data before destroying resources.**
+** Make sure to save important data before destroying resources.**
 
 ---------------------------------------------------------------------------------------
 
-## 🤝 Contribution
+##  Contribution
 
 Fork this repo
 
@@ -408,28 +408,29 @@ Commit your changes → git commit -m "Add feature"
 
 Push to branch → git push origin feature-name
 
-Open a Pull Request 🚀
+Open a Pull Request 
 
 ---------------------------------------------------------
 
-## 👨‍💻 Author
+##  Author
 
 Name: Atharva Chavhan
 
-📧 Email: atharvachavhan18@gmail.com
+ Email: atharvachavhan18@gmail.com
 
-💻 GitHub: https://github.com/atharva18-hue
+ GitHub: https://github.com/atharva18-hue
 
-🔗 LinkedIn: https://www.linkedin.com/in/atharva-chavhan-b5742b259/
+ LinkedIn: https://www.linkedin.com/in/atharva-chavhan-b5742b259/
 
 ---------------------------------------------------
 
-## 📜 License
+##  License
 
 This project is licensed under the MIT License – see the LICENSE
  file for details.
 
 ----------------------------------------------------------------------------
+
 
 
 
