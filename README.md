@@ -257,7 +257,7 @@ This project can be run **locally using Docker Compose** or **on Kubernetes (Min
 
 ---
 
-## 1️ Clone the Repository
+## 1. Clone the Repository
 
 git clone https://github.com/atharva18-hue/DevOps-E-Commerce-Project.git
 
@@ -265,7 +265,7 @@ cd DevOps-E-Commerce-Project
 
 --------------------------------------
 
-## 2️ Run Locally with Docker Compose
+## 2. Run Locally with Docker Compose
 
 **All microservices (frontend + product + order) are containerized with Docker.**
 
@@ -288,7 +288,7 @@ docker-compose down
 
 ------------------------------------------------------------------------
 
-## 3️ Run on Kubernetes (Minikube or Cloud Cluster)
+## 3. Run on Kubernetes (Minikube or Cloud Cluster)
 
 **Start Minikube (or use your cloud EKS/GKE cluster):**
 minikube start
@@ -324,7 +324,7 @@ Access frontend: http://localhost:8080
 
 -------------------------------------------------------------------------
 
-## 4️ Deploy with Helm (Optional)
+## 4. Deploy with Helm (Optional)
 
 **You can deploy the project via Helm charts:**
  **Install**
@@ -340,7 +340,7 @@ helm uninstall devops-ecommerce -n devops-project
 
 -------------------------------------------------------------------------
 
-## 5️ Infrastructure as Code (Terraform + Ansible)
+## 5. Infrastructure as Code (Terraform + Ansible)
 
 **Terraform:**
 cd terraform
@@ -365,7 +365,7 @@ Installs dependencies on servers and deploys microservices.
 
 ----------------------------------------------------------------------
 
-## 6️ Verify & Access
+## 6. Verify & Access
 
 **Frontend:** http://localhost:8080 (Docker/K8s port-forward)
 
@@ -383,7 +383,7 @@ Logging: Kibana/EFK stack to visualize logs from all services.
 
 -------------------------------------------------------------
 
-## 7️ Stop/Teardown
+## 7. Stop/Teardown
 
 **Docker Compose:**
 docker-compose down
